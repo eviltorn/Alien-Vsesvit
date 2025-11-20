@@ -1,0 +1,262 @@
+body {
+    background-color: #1a1a1a; 
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0; 
+}
+
+/* Хеадер та Навігація */
+.top-bar {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    background-color: #1a1a1a; 
+    padding: 20px 20px;
+    position: relative;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 0; 
+    padding: 0;
+}
+
+.header-logo {
+    width: 200px; 
+    height: auto; 
+    margin-bottom: 5px; 
+}
+
+.header-subtitle {
+    color: #5abf5a; 
+    font-size: 1.2em; 
+    font-weight: normal;
+    margin: 0; 
+}
+
+/* Хвіст*/
+.animated-tail {
+    height: 250px; 
+    width: auto; 
+    position: absolute; 
+    right: 180px; 
+    top: 5px; 
+    margin: 0; 
+    animation: tail-sway 3s ease-in-out infinite alternate; 
+    transform-origin: bottom center; 
+}
+
+/* Навігація */
+.main-nav {
+    margin-left: auto;
+}
+
+.main-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.main-nav li {
+    background-color: #404040; 
+    padding: 8px 15px;
+    margin-bottom: 3px;
+    position: relative; 
+    display: flex;
+    align-items: center;
+}
+
+.main-nav a {
+    color: #cccccc;
+    text-decoration: none;
+    font-size: 1em;
+    display: block; 
+}
+
+.main-nav .active {
+    background-color: #555555; 
+}
+
+.main-nav .active a {
+    color: #ffffff; 
+    font-weight: bold;
+}
+
+/* Стрілочка */
+.main-nav .indicator {
+    color: #5abf5a; 
+    font-size: 1em;
+    margin-right: 10px; 
+}
+
+.main-nav li:not(.active) .indicator {
+    display: none; 
+}
+
+.category-row {
+    background-color: #2c2c2c;
+    margin-bottom: 20px; 
+    padding: 10px 0; 
+}
+
+.category-row-content {
+    width: 950px; 
+    margin: 0 auto; 
+}
+
+.section-title {
+    color: #ffffff;
+    font-size: 1.5em;
+    font-weight: normal;
+    background-color: transparent; 
+    padding: 0; 
+    margin: 0; 
+    width: 100%; 
+    box-sizing: border-box; 
+    display: flex;
+    justify-content: flex-start; 
+    align-items: center;
+}
+
+.category-wrapper {
+    display: flex;
+    align-items: center;
+    border-left: 2px solid #555555;
+    border-right: 2px solid #555555;
+    padding: 0 20px; 
+}
+
+.arrow-down {
+    color: #cccccc;
+    font-size: 0.8em;
+    margin-left: 10px;
+}
+
+.tile-container {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 15px; 
+    width: 950px;
+    margin: 0 auto 50px auto; 
+}
+
+.tile-block {
+    width: 178px; 
+    height: 277px; 
+    background-color: #2c2c2c; 
+    display: flex;
+    flex-direction: column; 
+    box-sizing: border-box; 
+    padding: 0; 
+    border: 3px solid transparent; 
+    transition: border-color 0.2s ease;
+}
+
+.tile-block:hover {
+    border-color: #5abf5a; 
+}
+
+.tile-block .image-link {
+    display: block;
+    height: 242px; 
+    overflow: hidden; 
+}
+
+.tile-block img {
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    display: block;
+}
+
+/* Підпис та опис */
+.tile-caption {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #2c2c2c; 
+    padding: 4px 5px; 
+    text-align: center;
+    line-height: 1.2;
+}
+
+.tile-caption a {
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.tile-description {
+    color: #cccccc; 
+    font-size: 0.7em;
+    margin: 0; 
+    padding: 0;
+}
+
+/* футер */
+footer {
+    background-color: #2c2c2c; 
+    padding: 20px 20px;
+    font-size: 0.9em;
+    color: #999999;
+    display: flex; 
+    justify-content: space-between; 
+}
+
+.footer-nav a {
+    color: #ffffff; 
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.footer-nav a:visited {
+    color: #ff0202;
+}
+
+.author-text {
+    color: #999999;
+}
+
+.separator {
+    margin-left: 5px;
+    margin-right: 10px;
+}
+
+
+
+@media (max-width: 980px) {
+    .category-row {
+        width: auto;
+        padding: 10px 10px 0 10px;
+    }
+    .category-row-content {
+        width: auto;
+        margin: 0;
+    }
+    
+    .tile-container {
+        width: auto;
+        justify-content: center;
+        margin: 0 10px 50px 10px;
+    }
+
+    header {
+        align-items: center;
+    }
+    .top-bar {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+    }
+    .main-nav {
+        margin-top: 15px;
+    }
+
+    .animated-tail {
+        display: none; 
+    }
+}
